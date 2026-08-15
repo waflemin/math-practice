@@ -1,0 +1,20 @@
+{
+  "name": "Grade 3 Math Practice - Home Connections Unit 1",
+  "short_name": "Math Practice",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f8ff",
+  "theme_color": "#6d5efc",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
