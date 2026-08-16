@@ -1,19 +1,17 @@
-GRADE 3 MATH PRACTICE - PWA
+Math Practice PWA — full Unit 1 PDF
 
-Files:
-- index.html
-- manifest.webmanifest
-- service-worker.js
-- icon-192.png
-- icon-512.png
+PDF coverage:
+- All 20 PDF pages represented on the home screen.
+- Page 6 is blank in the source PDF and has no practice.
+- 213 interactive practice screens across 19 practice pages.
+- Free-written explanation prompts were omitted or adapted to multiple choice.
+- Numeric answers use the persistent touch keypad and do not invoke the device keyboard.
+- Streak resets after an incorrect answer.
+- Completed PDF pages are stored in browser localStorage only.
+- Individual answers are not stored.
+- Home screen includes a Reset completed-page checkmarks control.
 
-To use as a normal webpage:
-Upload all files in this folder together to any HTTPS static web host.
-
-To install on iPhone/iPad:
-1. Open the hosted index page in Safari.
-2. Tap Share.
-3. Choose Add to Home Screen.
-4. Launch from the new Home Screen icon.
-
-The app does not currently save answers or progress after it is closed.
+GitHub:
+Upload the contents of this ZIP to the ROOT of waflemin/math-practice.
+Replace the prior index.html, service-worker.js, manifest.webmanifest and icon files.
+GitHub Pages should redeploy automatically.
